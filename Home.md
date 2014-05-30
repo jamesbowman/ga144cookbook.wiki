@@ -8,4 +8,6 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 [[drop in slot 3]]
 
 ## Nodes
+[[best wire node]]
+
 ## System-level
