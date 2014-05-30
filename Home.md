@@ -5,6 +5,7 @@ This is a curated collection of cooks for instruction, node, and system-level re
 Feel free to add a recipe by creating a "New Page" and linking to it from this front-page.
 
 ## Programming the F18A
+[[generating 0 and -1]]
 [[drop in slot 3]]
 
 ## Nodes
