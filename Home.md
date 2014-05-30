@@ -12,3 +12,10 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[best wire node]]
 
 ## System-level
+
+## Sources
+* http://www.colorforth.com/inst.htm
+* http://www.colorforth.com/arith.htm
+* http://www.colorforth.com/etherCode.htm
+* http://www.forth.org/svfig/kk/11-2013-Shattuck.pdf
+
