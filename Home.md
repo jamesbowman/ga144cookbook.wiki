@@ -13,7 +13,7 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 
 ## System-level
 
-## Sources
+## Appendix: sources
 * http://www.colorforth.com/inst.htm
 * http://www.colorforth.com/arith.htm
 * http://www.colorforth.com/etherCode.htm
