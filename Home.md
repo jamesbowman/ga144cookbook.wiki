@@ -1,6 +1,6 @@
 # GA144 Cookbook Wiki
 
-This is a curated collection of cooks for instruction, node, and system-level recipes for the low-power massively-parallel GA144 chip.
+This is a curated collection of recipes for instruction, node, and system-level recipes for the low-power massively-parallel GA144 chip.
 
 Feel free to add a recipe by creating a "New Page" and linking to it from this front-page.
 
