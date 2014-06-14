@@ -1,0 +1,95 @@
+In exploring the GA144 DAC nodes I ended up creating a silly AM transmitter. I used node 709 to generate a carrier and 713 to generate an audible tone. The modulation is done with a 2N3904 transistor. I successfully picked up the tone on a radio across the room. I have no idea if this would ever be useful or not. I thought it would be interesting to get a receiver working and transmit some simple serial data. 
+
+    ![](https://dl.dropboxusercontent.com/u/17287854/Schem.JPG)
+
+----NODE---- 709
+
+( Carrier )
+
+#0x34
+#0xE6
+#0xBE
+#0xAB
+#0xBE
+#0xE6
+#0x34
+#0x1AA
+#0x1C8
+#0x11E
+#0x146
+#0x155
+#0x146
+#0x11E
+#0x1C8
+#0x1AA
+#0x0
+
+: wave 
+   @+ 15 for 
+     0 push . .         ( the 0 here can adjust the freq )
+         unext !b . .
+      @+ next        
+   a! wave ;
+         
+
+
+----ENDRAM
+
+dup or a! .
+wave
+
+----ENDNODE
+
+
+----NODE---- 713
+
+
+( Signal )
+
+#0x64
+#0x34
+#0xD8
+#0xE6
+#0x86
+#0xBE
+#0xAC
+#0xAB
+#0xAC
+#0xBE
+#0x86
+#0xE6
+#0xD8
+#0x34
+#0x64
+#0x1AA
+#0x198
+#0x1C8
+#0x124
+#0x11E
+#0x17E
+#0x146
+#0x150
+#0x155
+#0x150
+#0x146
+#0x17E
+#0x11E
+#0x124
+#0x1C8
+#0x198
+#0x1AA
+#0x0
+
+: wave 
+   @+ 31 for 
+      0x1FFF push . .
+         . . . unext 
+     !b @+ next        
+   a! wave ;
+
+----ENDRAM
+
+dup or a! .
+wave
+
+----ENDNODE
