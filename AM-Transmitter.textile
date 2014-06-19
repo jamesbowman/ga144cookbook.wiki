@@ -1,6 +1,6 @@
 In exploring the GA144 DAC nodes I ended up creating a silly AM transmitter. I used node 709 to generate a carrier and 713 to generate an audible tone. The modulation is done with a 2N3904 transistor. I successfully picked up the tone on a radio across the room. I have no idea if this would ever be useful or not. I thought it would be interesting to get a receiver working and transmit some simple serial data. 
 
-    ![](https://dl.dropboxusercontent.com/u/17287854/Schem.JPG)
+  "Schematic":https://dl.dropboxusercontent.com/u/17287854/Schem.JPG
 
 ----NODE---- 709
 
