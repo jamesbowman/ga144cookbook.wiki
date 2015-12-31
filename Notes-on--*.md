@@ -1,6 +1,6 @@
 Recently I was working on some nodes for drawing simple geometric primitives on a small LCD using the GA144. The screen resolution was 128 x 128. This meant that the coordinates of a point in this 2D plane can be represented by a tuple of 7 bit integers. Conveniently  this allows me to pack a point or 2D vector into a single 18bit word and still have 4 bits left for additional data or flags. Most geometric transformations or intersection tests require a multiply operation. The GA144 does not have a full 18x18 multiplier but does have a "Multiply Step" instruction. At first I went to great lengths to avoid having to do any multiplies at all because an 18 x 18 multiply function using the multiply step takes close to 100ns. 
 
-* : 
+* :  
     a! @p dup dup
     17 
     or push 
