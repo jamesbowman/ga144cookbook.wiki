@@ -10,11 +10,13 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[testing bit 0]]
 * [[case]]
 * [[Swaps]]
+* [[Notes on  *]]
 
 ## Nodes
 * [[best wire node]]
 
 ## System-level
+* [[AM Transmitter]]
 
 ## Appendix: sources
 * http://www.colorforth.com/inst.htm
