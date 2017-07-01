@@ -8,6 +8,8 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[generating 0 and -1]]
 * [[drop in slot 3]]
 * [[testing bit 0]]
+* [[case]]
+* [[Swaps]]
 
 ## Nodes
 * [[best wire node]]
