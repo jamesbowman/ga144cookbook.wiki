@@ -6,7 +6,7 @@ Recently I was working on some nodes for drawing simple geometric primitives on 
     `or push   `
     `+* unext a ; `    
 
-The nice thing about the +* instruction is there are variations on how it can be used, especially  if you don't need a full 18 bit multiply. In my case I only needed a 7b x 7b operation. Like the + instruction, +* needs another cycle for the ripple carry to propagate  through the second half of the 18 bit word. The unext in the examples so far take care of that. All of this is documented nicely at http://www.colorforth.com/arith.htm.
+The nice thing about the +* instruction is there are variations on how it can be used, especially  if you don't need a full 18 bit multiply. In my case I only needed a 7b x 7b operation. Like the + instruction, +* needs another cycle for the ripple carry to propagate  through the second half of the 18 bit word. The unext in the examples so far take care of that. All of this is documented nicely at https://colorforth.github.io/arith.htm.
 
 `: *7b`
     `a! @p dup dup`
