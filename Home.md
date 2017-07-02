@@ -19,8 +19,8 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[AM Transmitter]]
 
 ## Appendix: sources
-* http://www.colorforth.com/inst.htm
-* http://www.colorforth.com/arith.htm
-* http://www.colorforth.com/etherCode.htm
+* https://colorforth.github.io/inst.htm
+* https://colorforth.github.io/arith.htm
+* https://colorforth.github.io/etherCode.htm
 * http://www.forth.org/svfig/kk/11-2013-Shattuck.pdf
 
