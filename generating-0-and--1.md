@@ -12,4 +12,4 @@ And to load `-1` onto the data stack, append a `-` instruction:
     dup or -
 
 
-Source: http://www.colorforth.com/inst.htm
+Source: https://colorforth.github.io/inst.htm
