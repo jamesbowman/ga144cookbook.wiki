@@ -11,6 +11,7 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[case]]
 * [[Swaps]]
 * [[Notes on  *]]
+* [[value]]
 
 ## Nodes
 * [[best wire node]]
