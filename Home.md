@@ -9,7 +9,7 @@ Feel free to add a recipe by creating a "New Page" and linking to it from this f
 * [[drop in slot 3]]
 * [[testing bit 0]]
 * [[case]]
-* [[Swaps]]
+* [[swaps]]
 * [[Notes on  *]]
 * [[value]]
 
